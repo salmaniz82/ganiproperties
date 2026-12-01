@@ -1,0 +1,99 @@
+{
+  "name": "Global header",
+  "title": "Global header",
+  "template": "page",
+  "order": [
+    "logo",
+    "main-navigation",
+    "mobile-menu",
+    "right-cta"
+  ],
+  "sections": {
+    "logo": {
+      "type": "global-header-logo",
+      "disabled": false,
+      "data": {
+        "image": "/images/gani-logo-original.png",
+        "alt": "Gani Property Services",
+        "url": "/",
+        "label": "Gani Property Services home"
+      }
+    },
+    "main-navigation": {
+      "type": "global-header-navigation",
+      "disabled": false,
+      "data": {
+        "label": "Main navigation",
+        "items": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Rent",
+            "url": "/rent"
+          },
+          {
+            "label": "Landlords",
+            "url": "/landlords"
+          },
+          {
+            "label": "About",
+            "url": "/about"
+          },
+          {
+            "label": "Contact",
+            "url": "/contact"
+          }
+        ]
+      }
+    },
+    "mobile-menu": {
+      "type": "global-header-mobile",
+      "disabled": false,
+      "data": {
+        "label": "Mobile navigation",
+        "toggle_label": "Open navigation",
+        "items": [
+          {
+            "label": "Home",
+            "url": "/"
+          },
+          {
+            "label": "Rent",
+            "url": "/rent"
+          },
+          {
+            "label": "Landlords",
+            "url": "/landlords"
+          },
+          {
+            "label": "About",
+            "url": "/about"
+          },
+          {
+            "label": "Contact",
+            "url": "/contact"
+          }
+        ]
+      }
+    },
+    "right-cta": {
+      "type": "global-header-cta",
+      "disabled": false,
+      "data": {
+        "items": [
+          {
+            "label": "020 8673 7778",
+            "url": "tel:02086737778"
+          },
+          {
+            "label": "Book a free consultation",
+            "url": "/contact"
+          }
+        ]
+      }
+    }
+  }
+}
+

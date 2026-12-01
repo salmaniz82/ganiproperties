@@ -35,6 +35,7 @@
         <a class="{{ request()->routeIs('admin.properties*') ? 'active' : '' }}" href="{{ route('admin.properties.index') }}">{!! $icon('properties') !!}<span>Properties</span></a>
         <a class="{{ request()->routeIs('admin.media*') ? 'active' : '' }}" href="{{ route('admin.media') }}">{!! $icon('media') !!}<span>Media</span></a>
         <a class="{{ request()->routeIs('admin.pages*') ? 'active' : '' }}" href="{{ route('admin.pages') }}">{!! $icon('pages') !!}<span>Pages</span></a>
+        <a class="{{ request()->routeIs('admin.site.*') ? 'active' : '' }}" href="{{ route('admin.site.index') }}">{!! $icon('store') !!}<span>Global Layout</span></a>
         <div class="nav-divider"></div>
         <a class="{{ request()->routeIs('admin.settings') ? 'active' : '' }}" href="{{ route('admin.settings') }}">{!! $icon('settings') !!}<span>Settings</span></a>
     </nav>

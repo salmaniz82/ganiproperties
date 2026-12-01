@@ -59,14 +59,6 @@ class DatabaseSeeder extends Seeder
                 'Landlord services, including lettings, property management and guaranteed rent arrangements, are subject to written terms agreed directly with the client. Fees, service levels, notice periods and responsibilities should be confirmed in the signed agency agreement.',
                 'Nothing on this website should be treated as legal, mortgage, tax, planning or investment advice. Clients should take independent professional advice where appropriate.',
             ]),2],
-            ['Refund Policy','refund-policy',implode("\n\n", [
-                'This draft refund policy is intended as a practical reference for any future paid services, holding payments, administration fees or online payments connected with Gani Property Services. It should be checked against the final fee structure and current legal requirements before launch.',
-                'Where a payment is taken for a clearly defined service, the refund position should be explained before payment is made. Refunds may depend on the type of payment, the stage reached, the work already completed and any signed agreement between the parties.',
-                'For tenant or applicant payments, any holding deposit, reservation payment or agreed fee should be handled in line with applicable housing legislation and the written terms supplied at the time of payment.',
-                'For landlord services, refunds or cancellations should follow the signed agency, lettings, management or guaranteed rent agreement. Where marketing, compliance checks, referencing, photography or administrative work has already started, reasonable costs may be retained if the agreement allows.',
-                'If a payment is made in error, duplicated or processed incorrectly, the client should contact Gani Property Services promptly with the payment date, amount, payer name and reason for the request so the matter can be reviewed.',
-                'Approved refunds should normally be returned to the original payment method. Processing times may depend on the bank, card provider or payment platform used.',
-            ]),3],
             ['Return Policy','return-policy',implode("\n\n", [
                 'Gani Property Services is a property agency and does not generally sell physical goods through this website. This draft return policy is included as a reference in case the live site later offers paid documents, downloadable guides, printed materials or other resources.',
                 'For digital resources, returns may not apply once access has been provided or a download has started, unless the item is faulty, duplicated or not as described.',
@@ -99,8 +91,7 @@ class DatabaseSeeder extends Seeder
         Page::whereIn('slug', ['about-us', 'about-static'])->delete();
 
         foreach ([
-            ['Services','services',"Gani Property Services pages are managed through the JSON page customizer.\n\nDefault content fallback: use this page to describe lettings, guaranteed rent, property management, landlord advice and tenant support.\n\nThis text remains useful for search, exports and fallback rendering even when the visual customizer template is active.",'page-customizer/templates/services.json',6],
-            ['Events','events',"Gani Property Services event and update content is managed through the JSON page customizer.\n\nDefault content fallback: describe landlord open days, valuation campaigns, rental market updates and local property events.\n\nThis text can be edited from the dashboard while the visible page body is controlled by flexible customizer sections.",'page-customizer/templates/events.json',7],
+            ['Homepage','home','Homepage content is managed in the customizer.','page-customizer/templates/home.json',0],
             ['Landlords','landlords',"Property management and lettings support for landlords in Balham and South London.",'page-customizer/templates/landlords.json',8],
             ['About Us','about',"Independent property advice, sales, lettings and management services from Gani Property Services in Balham.",'page-customizer/templates/about.json',9],
         ] as [$title,$slug,$content,$template,$position]) {

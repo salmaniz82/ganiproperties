@@ -2,6 +2,26 @@
   "id": "testimonials",
   "name": "Testimonials",
   "schema": {
+    "variant": {
+      "type": "text",
+      "label": "Layout variant"
+    },
+    "title": {
+      "type": "text",
+      "label": "Title"
+    },
+    "anchor": {
+      "type": "text",
+      "label": "Anchor ID"
+    },
+    "button": {
+      "type": "text",
+      "label": "Button label"
+    },
+    "button_url": {
+      "type": "text",
+      "label": "Button URL"
+    },
     "items": {
       "type": "array",
       "label": "Testimonials",

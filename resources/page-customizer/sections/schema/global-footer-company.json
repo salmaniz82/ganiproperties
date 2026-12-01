@@ -1,0 +1,18 @@
+{
+  "id": "global-footer-company",
+  "name": "Company details",
+  "schema": {
+    "title": {
+      "type": "text",
+      "label": "Company name"
+    },
+    "body": {
+      "type": "textarea",
+      "label": "Company details"
+    }
+  },
+  "presets": {
+    "title": "Gani Property Services Ltd",
+    "body": "Company number: 3514049\n\nOur client money protection is handled by Total Property."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "global-footer-contact",
+  "name": "Contact details",
+  "schema": {
+    "title": {
+      "type": "text",
+      "label": "Heading"
+    },
+    "items": {
+      "type": "array",
+      "label": "Contact details",
+      "item": {
+        "label": {
+          "type": "textarea",
+          "label": "Text"
+        },
+        "url": {
+          "type": "text",
+          "label": "URL (optional)"
+        }
+      }
+    }
+  },
+  "presets": {
+    "title": "Contact",
+    "items": [
+      {
+        "label": "Balham High Rd\nLondon SW12 9AG UK",
+        "url": ""
+      },
+      {
+        "label": "Tel: 020 8673 7778",
+        "url": "tel:02086737778"
+      },
+      {
+        "label": "Fax: 020 8673 7780",
+        "url": ""
+      },
+      {
+        "label": "lettings@ganiproperties.co.uk",
+        "url": "mailto:lettings@ganiproperties.co.uk"
+      },
+      {
+        "label": "info@ganiproperties.co.uk",
+        "url": "mailto:info@ganiproperties.co.uk"
+      },
+      {
+        "label": "Working Hours\n9AM - 6PM Monday - Friday\n9AM - 1PM Saturday",
+        "url": ""
+      },
+      {
+        "label": "Our complaints procedure is available via WhatsApp, 24/7.",
+        "url": ""
+      }
+    ]
+  }
+}

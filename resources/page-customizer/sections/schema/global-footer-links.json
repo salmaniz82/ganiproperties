@@ -1,0 +1,53 @@
+{
+  "id": "global-footer-links",
+  "name": "Link group",
+  "schema": {
+    "title": {
+      "type": "text",
+      "label": "Group heading"
+    },
+    "items": {
+      "type": "array",
+      "label": "Links",
+      "item": {
+        "label": {
+          "type": "text",
+          "label": "Label"
+        },
+        "url": {
+          "type": "text",
+          "label": "URL"
+        }
+      }
+    }
+  },
+  "presets": {
+    "title": "Navigate",
+    "items": [
+      {
+        "label": "Rent",
+        "url": "/rent"
+      },
+      {
+        "label": "Buy",
+        "url": "/buy"
+      },
+      {
+        "label": "Commercial",
+        "url": "/commercial"
+      },
+      {
+        "label": "Landlords",
+        "url": "/landlords"
+      },
+      {
+        "label": "About",
+        "url": "/about"
+      },
+      {
+        "label": "Contact",
+        "url": "/contact"
+      }
+    ]
+  }
+}

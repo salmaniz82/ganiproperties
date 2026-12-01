@@ -1,0 +1,169 @@
+{
+  "name": "Global footer",
+  "title": "Global footer",
+  "template": "page",
+  "order": [
+    "logo",
+    "company",
+    "social-links",
+    "navigation",
+    "helpful-links",
+    "contact",
+    "copyright"
+  ],
+  "sections": {
+    "logo": {
+      "type": "global-footer-logo",
+      "disabled": false,
+      "data": {
+        "image": "/images/gani-logo-original.png",
+        "alt": "Gani Property Services",
+        "url": "/",
+        "label": "Gani Property Services home"
+      }
+    },
+    "company": {
+      "type": "global-footer-company",
+      "disabled": false,
+      "data": {
+        "title": "Gani Property Services Ltd",
+        "body": "Company number: 3514049\n\nOur client money protection is handled by Total Property."
+      }
+    },
+    "social-links": {
+      "type": "global-footer-social",
+      "disabled": false,
+      "data": {
+        "items": [
+          {
+            "label": "Gani Property Services on Instagram",
+            "url": "https://www.instagram.com/ganipropertyservices/",
+            "icon": "instagram"
+          },
+          {
+            "label": "Facebook",
+            "url": "#",
+            "icon": "facebook"
+          },
+          {
+            "label": "Google",
+            "url": "#",
+            "icon": "google"
+          }
+        ]
+      }
+    },
+    "navigation": {
+      "type": "global-footer-links",
+      "disabled": false,
+      "data": {
+        "title": "Navigate",
+        "items": [
+          {
+            "label": "Rent",
+            "url": "/rent"
+          },
+          {
+            "label": "Buy",
+            "url": "/buy"
+          },
+          {
+            "label": "Commercial",
+            "url": "/commercial"
+          },
+          {
+            "label": "Landlords",
+            "url": "/landlords"
+          },
+          {
+            "label": "About",
+            "url": "/about"
+          },
+          {
+            "label": "Contact",
+            "url": "/contact"
+          }
+        ]
+      }
+    },
+    "helpful-links": {
+      "type": "global-footer-links",
+      "disabled": false,
+      "data": {
+        "title": "Helpful links",
+        "items": [
+          {
+            "label": "Book a free consultation",
+            "url": "/contact"
+          },
+          {
+            "label": "Register for updates",
+            "url": "#updates-dialog"
+          },
+          {
+            "label": "Area guides",
+            "url": "/about#coverage"
+          },
+          {
+            "label": "FAQ",
+            "url": "/faq"
+          },
+          {
+            "label": "Privacy policy",
+            "url": "/privacy-policy"
+          },
+          {
+            "label": "Terms & conditions",
+            "url": "/terms"
+          }
+        ]
+      }
+    },
+    "contact": {
+      "type": "global-footer-contact",
+      "disabled": false,
+      "data": {
+        "title": "Contact",
+        "items": [
+          {
+            "label": "Balham High Rd\nLondon SW12 9AG UK",
+            "url": ""
+          },
+          {
+            "label": "Tel: 020 8673 7778",
+            "url": "tel:02086737778"
+          },
+          {
+            "label": "Fax: 020 8673 7780",
+            "url": ""
+          },
+          {
+            "label": "lettings@ganiproperties.co.uk",
+            "url": "mailto:lettings@ganiproperties.co.uk"
+          },
+          {
+            "label": "info@ganiproperties.co.uk",
+            "url": "mailto:info@ganiproperties.co.uk"
+          },
+          {
+            "label": "Working Hours\n9AM - 6PM Monday - Friday\n9AM - 1PM Saturday",
+            "url": ""
+          },
+          {
+            "label": "Our complaints procedure is available via WhatsApp, 24/7.",
+            "url": ""
+          }
+        ]
+      }
+    },
+    "copyright": {
+      "type": "global-footer-copyright",
+      "disabled": false,
+      "data": {
+        "text": "© GANI Property Services. All rights reserved",
+        "membership": "We are members of the Property Redress Scheme and UKALA."
+      }
+    }
+  }
+}
+

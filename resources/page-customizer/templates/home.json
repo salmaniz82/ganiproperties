@@ -1,0 +1,160 @@
+{
+  "name": "Homepage",
+  "title": "Homepage",
+  "template": "page",
+  "order": [
+    "search-banner",
+    "property-filter",
+    "property-list",
+    "benefit-grid",
+    "image-introduction",
+    "review-grid",
+    "valuation-banner"
+  ],
+  "sections": {
+    "search-banner": {
+      "type": "search-banner",
+      "disabled": false,
+      "data": {
+        "background_image": "/assets/hero-balham.jpg",
+        "eyebrow": "INDEPENDENT. LOCAL. BALHAM.",
+        "heading": "Local property people,\ndoing right by Balham",
+        "tagline": "Lettings, guaranteed rent and property management\nfrom an independent team on Balham High Road.",
+        "buttons": [
+          {
+            "label": "Search rentals",
+            "url": "/rent",
+            "style": "solid"
+          },
+          {
+            "label": "Book a free consultation",
+            "url": "/contact",
+            "style": "outline"
+          }
+        ]
+      }
+    },
+    "property-filter": {
+      "type": "property-filter",
+      "disabled": false,
+      "data": []
+    },
+    "property-list": {
+      "type": "property-list",
+      "disabled": false,
+      "data": {
+        "title": "Recently added properties",
+        "button": "View all properties →",
+        "button_url": "/rent",
+        "empty_message": "No properties are currently available. Please check back soon.",
+        "arrow_label": "→"
+      }
+    },
+    "benefit-grid": {
+      "type": "card-grid",
+      "disabled": false,
+      "data": {
+        "variant": "icons",
+        "title": "Why choose Gani?",
+        "cards": [
+          {
+            "title": "Local expertise",
+            "text": "We live and work on Balham High Road. We know the area inside and out.",
+            "image": "/images/icons/pin.svg",
+            "number": ""
+          },
+          {
+            "title": "Personal service",
+            "text": "You will deal with knowledgeable people who care about your move as much as you do.",
+            "image": "/images/icons/chat.svg",
+            "number": ""
+          },
+          {
+            "title": "Trusted advice",
+            "text": "Straightforward guidance for lettings, management and guaranteed rent.",
+            "image": "/images/icons/shield.svg",
+            "number": ""
+          },
+          {
+            "title": "Proven results",
+            "text": "Strong local marketing, great presentation and practical negotiation get the best outcome.",
+            "image": "/images/icons/key.svg",
+            "number": ""
+          }
+        ]
+      }
+    },
+    "image-introduction": {
+      "type": "image-content",
+      "disabled": false,
+      "data": {
+        "variant": "introduction",
+        "eyebrow": "OUR HOME. YOUR NEIGHBOURHOOD.",
+        "title": "Proudly independent on\nBalham High Road",
+        "body": "We have been part of the Balham community for years, helping landlords and tenants move with confidence.\nFrom Victorian terraces to modern apartments, we know the market and the people.",
+        "image": "/assets/gani-office.jpg.jpeg",
+        "image_alt": "Gani independent estate agency on Balham High Road",
+        "image_fit": "contain",
+        "items": [
+          {
+            "title": "Lettings",
+            "text": ""
+          },
+          {
+            "title": "Guaranteed rent",
+            "text": ""
+          },
+          {
+            "title": "Property management",
+            "text": ""
+          },
+          {
+            "title": "Landlord advice",
+            "text": ""
+          }
+        ]
+      }
+    },
+    "review-grid": {
+      "type": "testimonials",
+      "disabled": false,
+      "data": {
+        "variant": "grid",
+        "anchor": "reviews",
+        "title": "What our clients say",
+        "button": "View more reviews on Google →",
+        "button_url": "#reviews",
+        "items": [
+          {
+            "review": "Gani were excellent from start to finish. Great communication and a fantastic result on our letting. Highly recommend.",
+            "name": "Sarah M.",
+            "designation": "Balham, SW12"
+          },
+          {
+            "review": "The team are professional, friendly and always quick to respond. Our flat let within days.",
+            "name": "James T.",
+            "designation": "Tooting, SW17"
+          },
+          {
+            "review": "Honest advice and no hard sell. A refreshing experience with real local knowledge.",
+            "name": "Priya S.",
+            "designation": "Streatham, SW16"
+          }
+        ]
+      }
+    },
+    "valuation-banner": {
+      "type": "cta-banner",
+      "disabled": false,
+      "data": {
+        "variant": "strip",
+        "anchor": "valuation",
+        "title": "Your local property move starts here",
+        "body": "Book a free, no-obligation valuation with our Balham experts.",
+        "button": "Book a free consultation",
+        "button_url": "/contact",
+        "phone": "020 8673 7778"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "global-header-mobile",
+  "name": "Mobile menu",
+  "schema": {
+    "label": {
+      "type": "text",
+      "label": "Navigation label"
+    },
+    "toggle_label": {
+      "type": "text",
+      "label": "Menu button label"
+    },
+    "items": {
+      "type": "array",
+      "label": "Menu items",
+      "item": {
+        "label": {
+          "type": "text",
+          "label": "Label"
+        },
+        "url": {
+          "type": "text",
+          "label": "URL"
+        }
+      }
+    }
+  },
+  "presets": {
+    "label": "Mobile navigation",
+    "toggle_label": "Open navigation",
+    "items": [
+      {
+        "label": "Home",
+        "url": "/"
+      },
+      {
+        "label": "Rent",
+        "url": "/rent"
+      },
+      {
+        "label": "Landlords",
+        "url": "/landlords"
+      },
+      {
+        "label": "About",
+        "url": "/about"
+      },
+      {
+        "label": "Contact",
+        "url": "/contact"
+      }
+    ]
+  }
+}

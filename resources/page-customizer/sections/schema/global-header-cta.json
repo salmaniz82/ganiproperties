@@ -1,0 +1,32 @@
+{
+  "id": "global-header-cta",
+  "name": "Right CTA",
+  "schema": {
+    "items": {
+      "type": "array",
+      "label": "CTA items",
+      "item": {
+        "label": {
+          "type": "text",
+          "label": "Label"
+        },
+        "url": {
+          "type": "text",
+          "label": "URL (use tel: for a phone link)"
+        }
+      }
+    }
+  },
+  "presets": {
+    "items": [
+      {
+        "label": "020 8673 7778",
+        "url": "tel:02086737778"
+      },
+      {
+        "label": "Book a free consultation",
+        "url": "/contact"
+      }
+    ]
+  }
+}

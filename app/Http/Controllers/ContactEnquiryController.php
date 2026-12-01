@@ -18,6 +18,7 @@ class ContactEnquiryController extends Controller
             'email' => ['required', 'email', 'max:254'],
             'phone' => ['nullable', 'string', 'max:30', 'regex:/^[+0-9().\-\s]{7,30}$/'],
             'interest' => ['required', Rule::in(['Renting', 'Letting', 'Property management', 'Guaranteed rent', 'Other'])],
+            'location' => ['required', Rule::in(config('contact.locations'))],
             'message' => ['required', 'string', 'max:3000'],
         ]);
 

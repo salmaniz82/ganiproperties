@@ -28,64 +28,14 @@
     </svg>
 
     @php($activePage = $activePage ?? '')
-    <header class="site-header">
-        <a class="brand" href="{{ route('home') }}" aria-label="Gani Property Services home">
-            <img class="brand-logo" src="{{ asset('images/gani-logo-original.png') }}" width="711" height="246" alt="Gani Property Services">
-        </a>
-        <nav class="desktop-nav" aria-label="Main navigation">
-            <a href="{{ route('home') }}" @class(['is-active' => $activePage === 'home'])>Home</a>
-            <a href="{{ route('rent') }}" @class(['is-active' => $activePage === 'rent'])>Rent</a>
-            <a href="{{ route('landlords') }}" @class(['is-active' => $activePage === 'landlords'])>Landlords</a>
-            <a href="{{ route('about') }}" @class(['is-active' => $activePage === 'about'])>About</a>
-            <a href="{{ route('contact') }}" @class(['is-active' => $activePage === 'contact'])>Contact</a>
-            
-        </nav>
-        <div class="header-actions">
-            <a href="tel:02086737778"><svg class="icon"><use href="#icon-phone"/></svg>020 8673 7778</a>
-            <a class="button button-small" href="{{ route('contact') }}">Book a free valuation</a>
-        </div>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation" aria-label="Open navigation">&#9776;</button>
-        <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation">
-            <a href="{{ route('home') }}" @class(['is-active' => $activePage === 'home'])>Home</a>
-            <a href="{{ route('rent') }}" @class(['is-active' => $activePage === 'rent'])>Rent</a>
-            <a href="{{ route('landlords') }}" @class(['is-active' => $activePage === 'landlords'])>Landlords</a>
-            <a href="{{ route('about') }}" @class(['is-active' => $activePage === 'about'])>About</a>
-            <a href="{{ route('contact') }}" @class(['is-active' => $activePage === 'contact'])>Contact</a>
-            
-        </nav>
-    </header>
+    {!! app(\App\Services\PageCustomizerService::class)->renderGlobal('header', $globalPreview ?? null) !!}
 
     @if(session('success'))<div class="flash">{{ session('success') }}</div>@endif
     @if($errors->any())<div class="flash error">{{ $errors->first() }}</div>@endif
 
     @yield('content')
 
-    <footer class="footer" id="contact-footer">
-        <div class="footer-brand">
-            <a class="brand" href="{{ route('home') }}" aria-label="Gani Property Services home">
-                <img class="footer-logo" src="{{ asset('images/gani-logo-original.png') }}" width="711" height="246" alt="Gani Property Services">
-            </a>
-            <p>
-                <strong>Gani Property Services Ltd</strong><br>
-                Company number: 3514049<br><br>
-                Our client money protection is handled by Total Property.
-            </p>
-            <div class="socials"><a href="https://www.instagram.com/ganipropertyservices/" aria-label="Gani Property Services on Instagram"><svg><use href="#icon-instagram"/></svg></a><a href="#" aria-label="Facebook"><svg><use href="#icon-facebook"/></svg></a><a href="#" class="google" aria-label="Google">G</a></div>
-        </div>
-        <div class="footer-column"><h3>Navigate</h3><a href="{{ route('rent') }}">Rent</a><a href="{{ route('buy') }}">Buy</a><a href="{{ route('commercial') }}">Commercial</a><a href="{{ route('landlords') }}">Landlords</a><a href="{{ route('pages.show', 'services') }}">Services</a><a href="{{ route('pages.show', 'events') }}">Events</a><a href="{{ route('about') }}">About</a><a href="{{ route('contact') }}">Contact</a></div>
-        <div class="footer-column"><h3>Helpful links</h3><a href="{{ route('contact') }}">Book a free valuation</a><button class="footer-action" type="button" data-updates-open aria-haspopup="dialog" aria-controls="updates-dialog">Register for updates</button><a href="{{ route('about') }}#coverage">Area guides</a><a href="{{ route('pages.show', 'faq') }}">FAQ</a><a href="{{ route('pages.show', 'privacy-policy') }}">Privacy policy</a><a href="{{ route('pages.show', 'terms') }}">Terms &amp; conditions</a></div>
-        <div class="footer-column">
-            <h3>Contact</h3>
-            <p>Balham High Rd<br>London SW12 9AG UK</p>
-            <a href="tel:02086737778">Tel: 020 8673 7778</a>
-            <p>Fax: 020 8673 7780</p>
-            <a href="mailto:lettings@ganiproperties.co.uk">lettings@ganiproperties.co.uk</a>
-            <a href="mailto:info@ganiproperties.co.uk">info@ganiproperties.co.uk</a>
-            <p>Working Hours<br>9AM - 6PM Monday - Friday<br>9AM - 1PM Saturday</p>
-            <p>Our complaints procedure is available via WhatsApp, 24/7.</p>
-        </div>
-        <div class="copyright"><span>&copy; GANI Property Services. All rights reserved <span id="year">{{ date('Y') }}</span></span><span>We are members of the Property Redress Scheme and UKALA.</span></div>
-    </footer>
+    {!! app(\App\Services\PageCustomizerService::class)->renderGlobal('footer', $globalPreview ?? null) !!}
 
     <dialog class="updates-dialog" id="updates-dialog" aria-labelledby="updates-title">
         <button class="updates-close" type="button" data-updates-close aria-label="Close registration form">&times;</button>

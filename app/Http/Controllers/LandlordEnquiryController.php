@@ -21,6 +21,7 @@ class LandlordEnquiryController extends Controller
             'phone' => ['required', 'string', 'max:30', 'regex:/^[+0-9().\-\s]{7,30}$/'],
             'address' => ['required', 'string', 'max:500'],
             'property_type' => ['required', Rule::in(['Flat / apartment', 'House', 'Commercial property', 'Other'])],
+            'location' => ['required', Rule::in(config('contact.locations'))],
         ]);
         if ($validator->fails()) {
             return redirect()->to(route('landlords').'#landlord-enquiry')

@@ -1,0 +1,43 @@
+{
+  "id": "global-footer-social",
+  "name": "Social links",
+  "schema": {
+    "items": {
+      "type": "array",
+      "label": "Social links",
+      "item": {
+        "label": {
+          "type": "text",
+          "label": "Label"
+        },
+        "url": {
+          "type": "text",
+          "label": "URL"
+        },
+        "icon": {
+          "type": "text",
+          "label": "Icon (instagram, facebook or google)"
+        }
+      }
+    }
+  },
+  "presets": {
+    "items": [
+      {
+        "label": "Gani Property Services on Instagram",
+        "url": "https://www.instagram.com/ganipropertyservices/",
+        "icon": "instagram"
+      },
+      {
+        "label": "Facebook",
+        "url": "#",
+        "icon": "facebook"
+      },
+      {
+        "label": "Google",
+        "url": "#",
+        "icon": "google"
+      }
+    ]
+  }
+}

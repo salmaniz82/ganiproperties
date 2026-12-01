@@ -324,7 +324,7 @@ function addSection(type) {
 function renderAddSectionMenu() {
   addSectionMenu.innerHTML = '';
   schema.sections
-    .filter((definition) => !['header', 'footer'].includes(definition.id))
+    .filter((definition) => !['header', 'footer', 'global-header', 'global-footer'].includes(definition.id))
     .forEach((definition) => {
       const button = document.createElement('button');
       button.type = 'button';
@@ -380,9 +380,11 @@ function renderSectionList() {
     title.type = 'button';
     title.className = 'section-title';
     title.textContent = section.definition.name;
+    if (section.instance.type === 'global-footer-links' && section.instance.data.title) title.textContent = section.instance.data.title;
     title.addEventListener('click', () => openEditor(section.id));
 
     const visibility = document.createElement('button');
+    if (section.instance.type.startsWith('global-')) drag.hidden = true;
     visibility.type = 'button';
     visibility.className = `icon-button section-action visibility-toggle${section.instance.disabled ? ' is-hidden' : ''}`;
     visibility.innerHTML = icon(section.instance.disabled ? 'hidden' : 'eye');
@@ -404,7 +406,7 @@ function renderSectionList() {
       remove.addEventListener('click', () => removeSection(section.id));
       item.appendChild(remove);
     }
-    item.appendChild(visibility);
+    if (!section.instance.type.startsWith('global-')) item.appendChild(visibility);
     sectionList.appendChild(item);
   });
 }
@@ -432,6 +434,7 @@ function renderField(definition, key, value, path) {
       toggle.type = 'button';
       toggle.className = 'array-toggle';
       toggle.innerHTML = `${icon('chevron')}<span>${definition.label || key} ${index + 1}</span>`;
+      if (typeof item.label === 'string' && item.label.trim()) toggle.querySelector('span').textContent = item.label;
       toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       toggle.addEventListener('click', () => {
         if (isOpen) {

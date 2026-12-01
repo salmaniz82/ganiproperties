@@ -1,0 +1,168 @@
+{
+  "id": "global-header",
+  "name": "Global header",
+  "schema": {
+    "setting_1": {
+      "type": "text",
+      "label": "Link /"
+    },
+    "setting_2": {
+      "type": "image",
+      "label": "Logo image"
+    },
+    "setting_3": {
+      "type": "text",
+      "label": "Link /"
+    },
+    "setting_4": {
+      "type": "text",
+      "label": "Link /rent"
+    },
+    "setting_5": {
+      "type": "text",
+      "label": "Link /landlords"
+    },
+    "setting_6": {
+      "type": "text",
+      "label": "Link /about"
+    },
+    "setting_7": {
+      "type": "text",
+      "label": "Link /contact"
+    },
+    "setting_8": {
+      "type": "text",
+      "label": "Link /contact"
+    },
+    "setting_9": {
+      "type": "text",
+      "label": "Link /"
+    },
+    "setting_10": {
+      "type": "text",
+      "label": "Link /rent"
+    },
+    "setting_11": {
+      "type": "text",
+      "label": "Link /landlords"
+    },
+    "setting_12": {
+      "type": "text",
+      "label": "Link /about"
+    },
+    "setting_13": {
+      "type": "text",
+      "label": "Link /contact"
+    },
+    "setting_14": {
+      "type": "text",
+      "label": "aria-label Gani Property Services home"
+    },
+    "setting_15": {
+      "type": "text",
+      "label": "alt Gani Property Services"
+    },
+    "setting_16": {
+      "type": "text",
+      "label": "aria-label Main navigation"
+    },
+    "setting_17": {
+      "type": "text",
+      "label": "href tel:02086737778"
+    },
+    "setting_18": {
+      "type": "text",
+      "label": "aria-label Open navigation"
+    },
+    "setting_19": {
+      "type": "text",
+      "label": "aria-label Mobile navigation"
+    },
+    "setting_20": {
+      "type": "text",
+      "label": "Home"
+    },
+    "setting_21": {
+      "type": "text",
+      "label": "Rent"
+    },
+    "setting_22": {
+      "type": "text",
+      "label": "Landlords"
+    },
+    "setting_23": {
+      "type": "text",
+      "label": "About"
+    },
+    "setting_24": {
+      "type": "text",
+      "label": "Contact"
+    },
+    "setting_25": {
+      "type": "text",
+      "label": "020 8673 7778"
+    },
+    "setting_26": {
+      "type": "text",
+      "label": "Book a free consultation"
+    },
+    "setting_27": {
+      "type": "text",
+      "label": "&#9776;"
+    },
+    "setting_28": {
+      "type": "text",
+      "label": "Home"
+    },
+    "setting_29": {
+      "type": "text",
+      "label": "Rent"
+    },
+    "setting_30": {
+      "type": "text",
+      "label": "Landlords"
+    },
+    "setting_31": {
+      "type": "text",
+      "label": "About"
+    },
+    "setting_32": {
+      "type": "text",
+      "label": "Contact"
+    }
+  },
+  "presets": {
+    "setting_1": "/",
+    "setting_2": "/images/gani-logo-original.png",
+    "setting_3": "/",
+    "setting_4": "/rent",
+    "setting_5": "/landlords",
+    "setting_6": "/about",
+    "setting_7": "/contact",
+    "setting_8": "/contact",
+    "setting_9": "/",
+    "setting_10": "/rent",
+    "setting_11": "/landlords",
+    "setting_12": "/about",
+    "setting_13": "/contact",
+    "setting_14": "Gani Property Services home",
+    "setting_15": "Gani Property Services",
+    "setting_16": "Main navigation",
+    "setting_17": "tel:02086737778",
+    "setting_18": "Open navigation",
+    "setting_19": "Mobile navigation",
+    "setting_20": "Home",
+    "setting_21": "Rent",
+    "setting_22": "Landlords",
+    "setting_23": "About",
+    "setting_24": "Contact",
+    "setting_25": "020 8673 7778",
+    "setting_26": "Book a free consultation",
+    "setting_27": "&#9776;",
+    "setting_28": "Home",
+    "setting_29": "Rent",
+    "setting_30": "Landlords",
+    "setting_31": "About",
+    "setting_32": "Contact"
+  }
+}

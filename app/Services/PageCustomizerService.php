@@ -38,7 +38,21 @@ class PageCustomizerService
 
     public function templateOptions(): array
     {
-        return collect($this->templates())->pluck('name', 'path')->all();
+        return collect($this->templates())->reject(fn ($template) => str_starts_with(basename($template['path']), 'global-'))->pluck('name', 'path')->all();
+    }
+
+    public function renderGlobal(string $component, ?array $preview = null): string
+    {
+        abort_unless(in_array($component, ['header', 'footer'], true), 404);
+        $template = ($preview['component'] ?? null) === $component
+            ? $preview['template']
+            : $this->readTemplate('page-customizer/templates/global-'.$component.'.json');
+        if ($component === 'header') return '<header class="site-header">'.($template ? $this->renderTemplate($template, true) : '').'</header>';
+        $brand = $template ?? [];
+        $brand['order'] = ['logo', 'company', 'social-links'];
+        $columns = $template ?? [];
+        $columns['order'] = ['navigation', 'helpful-links', 'contact', 'copyright'];
+        return '<footer class="footer" id="contact-footer"><div class="footer-brand">'.$this->renderTemplate($brand, true).'</div>'.$this->renderTemplate($columns, true).'</footer>';
     }
 
     public function readTemplate(?string $path): ?array
@@ -350,6 +364,9 @@ class PageCustomizerService
 
     private function mergeBundledDataDefaults(array $saved, ?array $bundled): array
     {
+        $saved = \App\Support\HeaderCustomizer::upgrade($saved);
+        $saved = \App\Support\FooterCustomizer::upgrade($saved);
+        $saved = \App\Support\HomeCustomizer::upgrade($saved);
         if (! $bundled || ! is_array($saved['sections'] ?? null)) {
             return $saved;
         }

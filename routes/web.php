@@ -36,6 +36,8 @@ Route::prefix('dashboard')->name('admin.')->middleware(['auth','admin'])->group(
     Route::put('/media/{media}', [AdminMediaController::class,'update'])->name('media.update');
     Route::delete('/media/{media}', [AdminMediaController::class,'destroy'])->name('media.destroy');
     Route::get('/pages', [AdminPageController::class,'index'])->name('pages');
+    Route::view('/site', 'admin.global-layout')->name('site.index');
+    Route::any('/site/{component}/{operation?}', [\App\Http\Controllers\AdminSiteCustomizerController::class, 'handle'])->where('component', 'header|footer')->name('site.customizer');
     Route::get('/pages/create', [AdminPageController::class,'create'])->name('pages.create');
     Route::post('/pages', [AdminPageController::class,'store'])->name('pages.store');
     Route::get('/pages/{page}/edit', [AdminPageController::class,'edit'])->name('pages.edit');

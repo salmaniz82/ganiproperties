@@ -1,4 +1,4 @@
-<?php $items = $data['items'] ?? []; ?>
+<?php if (($data['variant'] ?? '') === 'grid') { echo view('store.sections.testimonials-grid', ['data' => $data])->render(); return; } $items = $data['items'] ?? []; ?>
 <section class="section-pad testimonials-section" data-testimonials>
   <div class="container">
     <p class="eyebrow">Testimonials</p>

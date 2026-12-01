@@ -1,3 +1,4 @@
+<?php if (($data['variant'] ?? '') === 'icons') { echo view('store.sections.card-grid-icons', ['data' => $data])->render(); return; } ?>
 <section class="card-grid-section">
     <div class="section">
         <div class="card-grid-heading"><div><p class="eyebrow"><?= esc($data['eyebrow'] ?? '') ?></p><h2><?= esc($data['title'] ?? '') ?></h2></div><p><?= esc($data['intro'] ?? '') ?></p></div>

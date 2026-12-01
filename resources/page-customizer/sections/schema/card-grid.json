@@ -1,1 +1,44 @@
-{"id":"card-grid","name":"Card grid","schema":{"eyebrow":{"type":"text","label":"Eyebrow"},"title":{"type":"text","label":"Title"},"intro":{"type":"textarea","label":"Introduction"},"cards":{"type":"array","label":"Cards","item":{"number":{"type":"text","label":"Number"},"image":{"type":"image","label":"Icon image"},"title":{"type":"text","label":"Title"},"text":{"type":"textarea","label":"Description"}}}}}
+{
+  "id": "card-grid",
+  "name": "Card grid",
+  "schema": {
+    "variant": {
+      "type": "text",
+      "label": "Layout variant"
+    },
+    "eyebrow": {
+      "type": "text",
+      "label": "Eyebrow"
+    },
+    "title": {
+      "type": "text",
+      "label": "Title"
+    },
+    "intro": {
+      "type": "textarea",
+      "label": "Introduction"
+    },
+    "cards": {
+      "type": "array",
+      "label": "Cards",
+      "item": {
+        "number": {
+          "type": "text",
+          "label": "Number"
+        },
+        "image": {
+          "type": "image",
+          "label": "Icon image"
+        },
+        "title": {
+          "type": "text",
+          "label": "Title"
+        },
+        "text": {
+          "type": "textarea",
+          "label": "Description"
+        }
+      }
+    }
+  }
+}

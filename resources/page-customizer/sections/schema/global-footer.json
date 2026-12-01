@@ -1,0 +1,293 @@
+{
+  "id": "global-footer",
+  "name": "Global footer",
+  "schema": {
+    "setting_1": {
+      "type": "text",
+      "label": "Link /"
+    },
+    "setting_2": {
+      "type": "image",
+      "label": "Logo image"
+    },
+    "setting_3": {
+      "type": "text",
+      "label": "Link /rent"
+    },
+    "setting_4": {
+      "type": "text",
+      "label": "Link /buy"
+    },
+    "setting_5": {
+      "type": "text",
+      "label": "Link /commercial"
+    },
+    "setting_6": {
+      "type": "text",
+      "label": "Link /landlords"
+    },
+    "setting_7": {
+      "type": "text",
+      "label": "Link /services"
+    },
+    "setting_8": {
+      "type": "text",
+      "label": "Link /events"
+    },
+    "setting_9": {
+      "type": "text",
+      "label": "Link /about"
+    },
+    "setting_10": {
+      "type": "text",
+      "label": "Link /contact"
+    },
+    "setting_11": {
+      "type": "text",
+      "label": "Link /contact"
+    },
+    "setting_12": {
+      "type": "text",
+      "label": "Link /about"
+    },
+    "setting_13": {
+      "type": "text",
+      "label": "Link /faq"
+    },
+    "setting_14": {
+      "type": "text",
+      "label": "Link /privacy-policy"
+    },
+    "setting_15": {
+      "type": "text",
+      "label": "Link /terms"
+    },
+    "setting_16": {
+      "type": "text",
+      "label": "aria-label Gani Property Services home"
+    },
+    "setting_17": {
+      "type": "text",
+      "label": "alt Gani Property Services"
+    },
+    "setting_18": {
+      "type": "text",
+      "label": "href https://www.instagram.com/ganipropertyservices/"
+    },
+    "setting_19": {
+      "type": "text",
+      "label": "aria-label Gani Property Services on Instagram"
+    },
+    "setting_20": {
+      "type": "text",
+      "label": "href #"
+    },
+    "setting_21": {
+      "type": "text",
+      "label": "aria-label Facebook"
+    },
+    "setting_22": {
+      "type": "text",
+      "label": "href #"
+    },
+    "setting_23": {
+      "type": "text",
+      "label": "aria-label Google"
+    },
+    "setting_24": {
+      "type": "text",
+      "label": "href tel:02086737778"
+    },
+    "setting_25": {
+      "type": "text",
+      "label": "href mailto:lettings@ganiproperties.co.uk"
+    },
+    "setting_26": {
+      "type": "text",
+      "label": "href mailto:info@ganiproperties.co.uk"
+    },
+    "setting_27": {
+      "type": "text",
+      "label": "Gani Property Services Ltd"
+    },
+    "setting_28": {
+      "type": "text",
+      "label": "Company number: 3514049"
+    },
+    "setting_29": {
+      "type": "text",
+      "label": "Our client money protection is handled by Total Property."
+    },
+    "setting_30": {
+      "type": "text",
+      "label": "G"
+    },
+    "setting_31": {
+      "type": "text",
+      "label": "Navigate"
+    },
+    "setting_32": {
+      "type": "text",
+      "label": "Rent"
+    },
+    "setting_33": {
+      "type": "text",
+      "label": "Buy"
+    },
+    "setting_34": {
+      "type": "text",
+      "label": "Commercial"
+    },
+    "setting_35": {
+      "type": "text",
+      "label": "Landlords"
+    },
+    "setting_36": {
+      "type": "text",
+      "label": "Services"
+    },
+    "setting_37": {
+      "type": "text",
+      "label": "Events"
+    },
+    "setting_38": {
+      "type": "text",
+      "label": "About"
+    },
+    "setting_39": {
+      "type": "text",
+      "label": "Contact"
+    },
+    "setting_40": {
+      "type": "text",
+      "label": "Helpful links"
+    },
+    "setting_41": {
+      "type": "text",
+      "label": "Book a free consultation"
+    },
+    "setting_42": {
+      "type": "text",
+      "label": "Register for updates"
+    },
+    "setting_43": {
+      "type": "text",
+      "label": "Area guides"
+    },
+    "setting_44": {
+      "type": "text",
+      "label": "FAQ"
+    },
+    "setting_45": {
+      "type": "text",
+      "label": "Privacy policy"
+    },
+    "setting_46": {
+      "type": "text",
+      "label": "Terms &amp; conditions"
+    },
+    "setting_47": {
+      "type": "text",
+      "label": "Contact"
+    },
+    "setting_48": {
+      "type": "text",
+      "label": "Balham High Rd"
+    },
+    "setting_49": {
+      "type": "text",
+      "label": "London SW12 9AG UK"
+    },
+    "setting_50": {
+      "type": "text",
+      "label": "Tel: 020 8673 7778"
+    },
+    "setting_51": {
+      "type": "text",
+      "label": "Fax: 020 8673 7780"
+    },
+    "setting_52": {
+      "type": "text",
+      "label": "Working Hours"
+    },
+    "setting_53": {
+      "type": "text",
+      "label": "9AM - 6PM Monday - Friday"
+    },
+    "setting_54": {
+      "type": "text",
+      "label": "9AM - 1PM Saturday"
+    },
+    "setting_55": {
+      "type": "text",
+      "label": "Our complaints procedure is available via WhatsApp, 24/7."
+    },
+    "setting_56": {
+      "type": "text",
+      "label": "&copy; GANI Property Services. All rights reserved"
+    },
+    "setting_57": {
+      "type": "text",
+      "label": "We are members of the Property Redress Scheme and UKALA."
+    }
+  },
+  "presets": {
+    "setting_1": "/",
+    "setting_2": "/images/gani-logo-original.png",
+    "setting_3": "/rent",
+    "setting_4": "/buy",
+    "setting_5": "/commercial",
+    "setting_6": "/landlords",
+    "setting_7": "/services",
+    "setting_8": "/events",
+    "setting_9": "/about",
+    "setting_10": "/contact",
+    "setting_11": "/contact",
+    "setting_12": "/about",
+    "setting_13": "/faq",
+    "setting_14": "/privacy-policy",
+    "setting_15": "/terms",
+    "setting_16": "Gani Property Services home",
+    "setting_17": "Gani Property Services",
+    "setting_18": "https://www.instagram.com/ganipropertyservices/",
+    "setting_19": "Gani Property Services on Instagram",
+    "setting_20": "#",
+    "setting_21": "Facebook",
+    "setting_22": "#",
+    "setting_23": "Google",
+    "setting_24": "tel:02086737778",
+    "setting_25": "mailto:lettings@ganiproperties.co.uk",
+    "setting_26": "mailto:info@ganiproperties.co.uk",
+    "setting_27": "Gani Property Services Ltd",
+    "setting_28": "Company number: 3514049",
+    "setting_29": "Our client money protection is handled by Total Property.",
+    "setting_30": "G",
+    "setting_31": "Navigate",
+    "setting_32": "Rent",
+    "setting_33": "Buy",
+    "setting_34": "Commercial",
+    "setting_35": "Landlords",
+    "setting_36": "Services",
+    "setting_37": "Events",
+    "setting_38": "About",
+    "setting_39": "Contact",
+    "setting_40": "Helpful links",
+    "setting_41": "Book a free consultation",
+    "setting_42": "Register for updates",
+    "setting_43": "Area guides",
+    "setting_44": "FAQ",
+    "setting_45": "Privacy policy",
+    "setting_46": "Terms & conditions",
+    "setting_47": "Contact",
+    "setting_48": "Balham High Rd",
+    "setting_49": "London SW12 9AG UK",
+    "setting_50": "Tel: 020 8673 7778",
+    "setting_51": "Fax: 020 8673 7780",
+    "setting_52": "Working Hours",
+    "setting_53": "9AM - 6PM Monday - Friday",
+    "setting_54": "9AM - 1PM Saturday",
+    "setting_55": "Our complaints procedure is available via WhatsApp, 24/7.",
+    "setting_56": "© GANI Property Services. All rights reserved",
+    "setting_57": "We are members of the Property Redress Scheme and UKALA."
+  }
+}

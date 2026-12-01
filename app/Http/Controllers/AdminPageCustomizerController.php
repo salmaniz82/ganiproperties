@@ -19,7 +19,9 @@ class AdminPageCustomizerController extends Controller
 
     public function schema(PageCustomizerService $customizer)
     {
-        return response()->json($customizer->sectionSchemas())->header('Cache-Control', 'no-store, no-cache, must-revalidate');
+        $schemas = $customizer->sectionSchemas();
+        $schemas['sections'] = array_values(array_filter($schemas['sections'], fn ($s) => ! str_starts_with($s['id'], 'global-')));
+        return response()->json($schemas)->header('Cache-Control', 'no-store, no-cache, must-revalidate');
     }
 
     public function template(Page $page, PageCustomizerService $customizer)
@@ -33,6 +35,12 @@ class AdminPageCustomizerController extends Controller
     {
         abort_unless($page->customizer_template, 404);
         $payload = $this->validatedTemplate($request);
+        if ($page->exists) {
+            abort_if(str_starts_with(basename($page->customizer_template), 'global-'), 422);
+            foreach ($payload['sections'] as $section) {
+                abort_if(str_starts_with($section['type'] ?? '', 'global-'), 422);
+            }
+        }
 
         $customizer->writeDraft($page->customizer_template, $payload);
 

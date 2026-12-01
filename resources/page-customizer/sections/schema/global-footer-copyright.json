@@ -1,0 +1,18 @@
+{
+  "id": "global-footer-copyright",
+  "name": "Copyright",
+  "schema": {
+    "text": {
+      "type": "text",
+      "label": "Copyright text (year is added automatically)"
+    },
+    "membership": {
+      "type": "text",
+      "label": "Membership text"
+    }
+  },
+  "presets": {
+    "text": "© GANI Property Services. All rights reserved",
+    "membership": "We are members of the Property Redress Scheme and UKALA."
+  }
+}

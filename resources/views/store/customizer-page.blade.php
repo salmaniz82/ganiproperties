@@ -13,10 +13,10 @@
 @endpush
 @endif
 @section('content')
-<div class="page-customizer-content">
+<div class="{{ $page->slug === 'home' ? 'home-customizer-content' : 'page-customizer-content' }}">
     {!! isset($customizerTemplate) ? $customizer->renderTemplate($customizerTemplate) : $customizer->render($page->customizer_template) !!}
 </div>
-@if($page->slug === 'landlords')
+@if(in_array($page->slug, ['landlords', 'landlord-backup'], true))
     @include('store.partials.landlord-enquiry')
 @endif
 @endsection

@@ -10,7 +10,7 @@ class ContactEnquiryTest extends TestCase
 {
     private function details(): array
     {
-        return ['name' => 'Aisha Khan', 'email' => 'aisha@example.com', 'phone' => '', 'interest' => 'Renting', 'message' => "Please arrange a viewing.\nThank you."];
+        return ['name' => 'Aisha Khan', 'email' => 'aisha@example.com', 'phone' => '', 'interest' => 'Renting', 'location' => 'Leicester', 'message' => "Please arrange a viewing.\nThank you."];
     }
 
     public function test_form_posts_to_laravel_and_keeps_property_prefill(): void
@@ -29,9 +29,21 @@ class ContactEnquiryTest extends TestCase
             return $mail->hasTo('team@example.com')
                 && $mail->envelope()->replyTo[0]->address === 'aisha@example.com'
                 && $mail->details['phone'] === null
-                && $mail->details['interest'] === 'Renting';
+                && $mail->details['interest'] === 'Renting'
+                && $mail->details['location'] === 'Leicester';
         });
         Mail::assertSentCount(1);
+    }
+
+    public function test_location_is_required_and_limited_to_offered_options(): void
+    {
+        Mail::fake();
+        foreach (['', 'Unknown location'] as $location) {
+            $this->from('/contact')->post('/contact', array_replace($this->details(), ['location' => $location]))
+                ->assertRedirect('/contact')->assertSessionHasErrors('location');
+        }
+        Mail::assertNothingSent();
+        $this->get('/contact')->assertOk()->assertSee('Please select a location')->assertSee('Balham')->assertSee('Leicester');
     }
 
     public function test_invalid_input_is_retained_without_sending(): void
@@ -77,6 +89,7 @@ class ContactEnquiryTest extends TestCase
         $this->assertStringContainsString('Aisha Khan', $html);
         $this->assertStringContainsString('+44 1234567890', $html);
         $this->assertStringContainsString('Renting', $html);
+        $this->assertStringContainsString('Leicester', $html);
         $this->assertStringContainsString('&lt;script&gt;', $html);
         $this->assertStringNotContainsString('<script>', $html);
         $this->assertStringContainsString('<br', $html);

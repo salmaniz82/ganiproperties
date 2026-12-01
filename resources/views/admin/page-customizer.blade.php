@@ -12,7 +12,13 @@
   <link rel="stylesheet" href="{{ asset('customizer/customizer.css') }}?v={{ filemtime(public_path('customizer/customizer.css')) }}">
 </head>
 <body>
-  <div class="customizer-shell" data-schema-url="{{ route('admin.pages.customizer.schema', $page) }}" data-template-url="{{ route('admin.pages.customizer.template', $page) }}" data-save-url="{{ route('admin.pages.customizer.save', $page) }}" data-publish-url="{{ route('admin.pages.customizer.publish', $page) }}" data-revisions-url="{{ route('admin.pages.customizer.revisions', $page) }}" data-restore-url="{{ route('admin.pages.customizer.restore', $page) }}" data-discard-url="{{ route('admin.pages.customizer.discard', $page) }}" data-upload-url="{{ route('admin.pages.customizer.upload', $page) }}" data-preview-url="{{ route('admin.pages.customizer.preview', $page) }}">
+  @php
+    $base = $base ?? null;
+    $customizerRoute = function ($action) use ($page, $base) {
+        return isset($base) ? $base.'/'.match ($action) { 'save' => 'template', 'discard' => 'draft', default => $action } : route('admin.pages.customizer.'.$action, $page);
+    };
+  @endphp
+  <div class="customizer-shell" data-schema-url="{{ $customizerRoute('schema') }}" data-template-url="{{ $customizerRoute('template') }}" data-save-url="{{ $customizerRoute('save') }}" data-publish-url="{{ $customizerRoute('publish') }}" data-revisions-url="{{ $customizerRoute('revisions') }}" data-restore-url="{{ $customizerRoute('restore') }}" data-discard-url="{{ $customizerRoute('discard') }}" data-upload-url="{{ $customizerRoute('upload') }}" data-preview-url="{{ $customizerRoute('preview') }}">
     <aside class="sidebar">
       <header>
         <div>
@@ -26,14 +32,14 @@
         <button id="publishButton" type="button" disabled>Publish</button>
       </div>
       <nav id="sectionList" class="section-list" aria-label="Sections"></nav>
-      <div class="add-section-wrap">
+      <div class="add-section-wrap" @if(isset($component)) hidden @endif>
         <button id="addSectionButton" class="add-section-button" type="button">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5v13M5.5 12h13" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg>
           <span>Add section</span>
         </button>
         <div id="addSectionMenu" class="add-section-menu" hidden></div>
       </div>
-      <a class="add-section-button" href="{{ route('admin.pages.edit', $page) }}">Back to page settings</a>
+      <a class="add-section-button" href="{{ isset($component) ? route('admin.site.index') : route('admin.pages.edit', $page) }}">{{ isset($component) ? 'Back to Global Layout' : 'Back to page settings' }}</a>
     </aside>
     <main class="editor">
       <section id="editPanel" class="panel" aria-hidden="true">
@@ -50,11 +56,11 @@
         <div class="preview-bar">
           <span id="previewLabel">Published preview</span>
           <div class="preview-links">
-            <a id="draftPreviewLink" href="{{ route('admin.pages.customizer.preview', $page) }}" target="_blank" rel="noopener" hidden>Preview draft</a>
-            <a href="{{ route('pages.show', $page->slug) }}" target="_blank" rel="noopener">Open public page</a>
+            <a id="draftPreviewLink" href="{{ $customizerRoute('preview') }}" target="_blank" rel="noopener" hidden>Preview draft</a>
+            <a href="{{ $page->slug === 'home' ? route('home') : route('pages.show', $page->slug) }}" target="_blank" rel="noopener">Open public page</a>
           </div>
         </div>
-        <iframe id="preview" src="{{ route('admin.pages.customizer.preview', $page) }}?preview_ts={{ time() }}" title="Page preview"></iframe>
+        <iframe id="preview" src="{{ $customizerRoute('preview') }}?preview_ts={{ time() }}" title="Page preview"></iframe>
       </section>
     </main>
   </div>

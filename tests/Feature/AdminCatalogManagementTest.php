@@ -321,7 +321,7 @@ class AdminCatalogManagementTest extends TestCase
 
         $this->get('/landlords')->assertOk()
             ->assertSee('Property management, handled.')
-            ->assertSee('Management from move-in to renewal')
+            ->assertSee('Frequently asked questions')->assertSee('data-faq-section', false)
             ->assertSee('data-customizer-section-id="hero"', false)
             ->assertSee('data-customizer-section-id="services"', false)
             ->assertSee('Book a landlord consultation');
@@ -344,7 +344,7 @@ class AdminCatalogManagementTest extends TestCase
         $template = app(\App\Services\PageCustomizerService::class)->readTemplate($page->customizer_template);
         $template['order'] = ['hero', 'services', 'intro', 'management', 'process', 'cta'];
         $template['sections']['management']['disabled'] = true;
-        $template['sections']['services']['data']['cards'][0]['image'] = '/customizer/uploads/valuation-icon.png';
+        $template['sections']['intro']['data']['cards'][0]['image'] = '/customizer/uploads/valuation-icon.png';
 
         $this->actingAs($admin)
             ->postJson("/dashboard/pages/{$page->id}/customizer/template", $template)
@@ -357,7 +357,7 @@ class AdminCatalogManagementTest extends TestCase
         $draft = $customizer->readDraftTemplate($page->customizer_template);
         $this->assertSame(['hero', 'services', 'intro', 'management', 'process', 'cta'], $draft['order']);
         $this->assertTrue($draft['sections']['management']['disabled']);
-        $this->assertSame('/customizer/uploads/valuation-icon.png', $draft['sections']['services']['data']['cards'][0]['image']);
+        $this->assertSame('/customizer/uploads/valuation-icon.png', $draft['sections']['intro']['data']['cards'][0]['image']);
         $this->get('/landlords')->assertOk()->assertDontSee('/customizer/uploads/valuation-icon.png');
         $this->actingAs($admin)->get("/dashboard/pages/{$page->id}/customizer/preview")
             ->assertOk()
@@ -408,7 +408,7 @@ class AdminCatalogManagementTest extends TestCase
             ->assertJson(['ok' => true, 'message' => 'Version restored as draft']);
         $restoredDraft = $customizer->readDraftTemplate($page->customizer_template);
         $this->assertArrayHasKey('intro', $restoredDraft['sections']);
-        $this->assertSame('/images/icons/key.svg', $restoredDraft['sections']['services']['data']['cards'][0]['image']);
+        $this->assertSame('/images/icons/key.svg', $restoredDraft['sections']['intro']['data']['cards'][0]['image']);
         $this->get('/landlords')->assertOk()->assertSee('/customizer/uploads/valuation-icon.png');
 
         $this->actingAs($admin)

@@ -1,0 +1,1 @@
+<a class="brand" href="{{ url($data['url'] ?? '/') }}" aria-label="{{ $data['label'] ?? '' }}"><img class="brand-logo" src="{{ $data['image'] ?? '' }}" alt="{{ $data['alt'] ?? '' }}" width="711" height="246"></a>

@@ -1,0 +1,28 @@
+{
+  "id": "global-header-logo",
+  "name": "Logo",
+  "schema": {
+    "image": {
+      "type": "image",
+      "label": "Logo"
+    },
+    "alt": {
+      "type": "text",
+      "label": "Image alt text"
+    },
+    "url": {
+      "type": "text",
+      "label": "Logo link"
+    },
+    "label": {
+      "type": "text",
+      "label": "Accessible link label"
+    }
+  },
+  "presets": {
+    "image": "/images/gani-logo-original.png",
+    "alt": "Gani Property Services",
+    "url": "/",
+    "label": "Gani Property Services home"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "content-card-carousel",
+  "name": "Content and card carousel",
+  "schema": {
+    "eyebrow": {"type": "text", "label": "Eyebrow"},
+    "title": {"type": "text", "label": "Title"},
+    "body": {"type": "textarea", "label": "Body paragraphs, one per line"},
+    "items": {"type": "array", "label": "Key points", "item": {"title": {"type": "text", "label": "Title"}, "text": {"type": "textarea", "label": "Description"}}},
+    "carousel_label": {"type": "text", "label": "Carousel accessibility label"},
+    "cards": {"type": "array", "label": "Slides", "item": {"number": {"type": "text", "label": "Number"}, "image": {"type": "image", "label": "Icon image"}, "title": {"type": "text", "label": "Title"}, "text": {"type": "textarea", "label": "Description paragraphs, one per line"}}}
+  },
+  "presets": {
+    "eyebrow": "How we help",
+    "title": "Support at every stage",
+    "body": "Introduce your services here.",
+    "items": [],
+    "carousel_label": "Our services",
+    "cards": [{"number": "01", "image": "/images/icons/key.svg", "title": "Personal support", "text": "Describe the service and how it helps your customers."}]
+  }
+}

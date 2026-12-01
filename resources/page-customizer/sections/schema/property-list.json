@@ -1,0 +1,33 @@
+{
+  "id": "property-list",
+  "name": "Property list",
+  "schema": {
+    "title": {
+      "type": "text",
+      "label": "Title"
+    },
+    "button": {
+      "type": "text",
+      "label": "Button label"
+    },
+    "button_url": {
+      "type": "text",
+      "label": "Button URL"
+    },
+    "arrow_label": {
+      "type": "text",
+      "label": "Card link label"
+    },
+    "empty_message": {
+      "type": "textarea",
+      "label": "Empty message"
+    }
+  },
+  "presets": {
+    "title": "Recently added properties",
+    "button": "View all properties →",
+    "button_url": "/rent",
+    "empty_message": "No properties are currently available. Please check back soon.",
+    "arrow_label": "→"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "search-banner",
+  "name": "Hero banner",
+  "schema": {
+    "background_image": {
+      "type": "image",
+      "label": "Background"
+    },
+    "eyebrow": {
+      "type": "text",
+      "label": "Eyebrow"
+    },
+    "heading": {
+      "type": "textarea",
+      "label": "Heading"
+    },
+    "tagline": {
+      "type": "textarea",
+      "label": "Tagline"
+    },
+    "buttons": {
+      "type": "array",
+      "label": "CTA buttons",
+      "item": {
+        "label": {
+          "type": "text",
+          "label": "Button label"
+        },
+        "url": {
+          "type": "text",
+          "label": "Button URL"
+        },
+        "style": {
+          "type": "text",
+          "label": "Style (solid or outline)"
+        }
+      }
+    }
+  },
+  "presets": {
+    "background_image": "/assets/hero-balham.jpg",
+    "eyebrow": "INDEPENDENT. LOCAL. BALHAM.",
+    "heading": "Local property people,\ndoing right by Balham",
+    "tagline": "Lettings, guaranteed rent and property management\nfrom an independent team on Balham High Road.",
+    "buttons": [
+      {
+        "label": "Search rentals",
+        "url": "/rent",
+        "style": "solid"
+      },
+      {
+        "label": "Book a free consultation",
+        "url": "/contact",
+        "style": "outline"
+      }
+    ]
+  }
+}

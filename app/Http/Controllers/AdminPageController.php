@@ -48,7 +48,7 @@ class AdminPageController extends Controller
             'title' => ['required', 'max:180'],
             'slug' => ['required', 'max:180', Rule::unique('pages')->ignore($page)],
             'content' => ['nullable', 'string'],
-            'customizer_template' => ['nullable', 'string', 'max:255'],
+            'customizer_template' => ['nullable', 'string', 'max:255', Rule::in(array_keys(app(PageCustomizerService::class)->templateOptions()))],
             'meta_title' => ['nullable', 'max:180'],
             'meta_keywords' => ['nullable', 'max:1000'],
             'schema' => ['nullable', 'json'],

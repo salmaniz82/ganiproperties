@@ -2,6 +2,10 @@
   "id": "faq",
   "name": "FAQ",
   "schema": {
+    "variant": {
+      "type": "text",
+      "label": "Layout variant"
+    },
     "eyebrow": {
       "type": "text",
       "label": "Eyebrow"
@@ -27,6 +31,10 @@
           "label": "Answer"
         }
       }
+    },
+    "intro": {
+      "type": "textarea",
+      "label": "Introduction"
     }
   },
   "presets": {

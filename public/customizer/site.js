@@ -1,5 +1,34 @@
 const requestForm = document.querySelector(".request-form");
 
+document.querySelectorAll('[data-content-card-carousel]').forEach((section) => {
+  const cards = Array.from(section.querySelectorAll('[data-content-card]'));
+  const controls = section.querySelector('[data-content-card-controls]');
+  const panel = section.querySelector('.content-card-carousel-panel');
+  const track = section.querySelector('[data-content-card-track]');
+  if (!cards.length || !panel || !track) return;
+  section.setAttribute('data-carousel-enhanced', 'true');
+  let active = 0;
+  const show = (index) => {
+    active = (index + cards.length) % cards.length;
+    cards.forEach((card, position) => {
+      card.setAttribute('aria-hidden', position === active ? 'false' : 'true');
+      card.inert = position !== active;
+    });
+    track.style.transform = `translateX(-${active * 100}%)`;
+    const status = section.querySelector('[data-content-card-status]');
+    if (status) status.textContent = `${String(active + 1).padStart(2, '0')} / ${String(cards.length).padStart(2, '0')}`;
+  };
+  section.querySelector('[data-content-card-prev]')?.addEventListener('click', () => show(active - 1));
+  section.querySelector('[data-content-card-next]')?.addEventListener('click', () => show(active + 1));
+  panel.addEventListener('keydown', (event) => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    show(active + (event.key === 'ArrowRight' ? 1 : -1));
+  });
+  show(0);
+  if (controls) controls.hidden = false;
+});
+
 if (requestForm) {
   requestForm.addEventListener("submit", (event) => {
     event.preventDefault();
